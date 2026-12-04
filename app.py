@@ -21,7 +21,7 @@ desc = '''Select a country to view total electricity generation,
 st.markdown(desc)
 
 #Creating the sidebar menu 
-country = st.sidebar.selectbox(label = "Select a Country", index = 6,
+country = st.sidebar.selectbox(label = "Select a Country", index = 25,
                                options = countries.keys())
 
 container_cat = st.sidebar.container()
